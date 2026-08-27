@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Thư viện trò chơi giáo dục lịch sử Việt Nam">
+    <meta name="theme-color" content="#0284C7">
+    <title>Thư Viện Trò Chơi Lịch Sử</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Nunito', sans-serif;
+            background: linear-gradient(160deg, #F0F9FF, #FEF9C3 35%, #FDF2F8 70%, #F0FDF4);
+            min-height: 100vh;
+            padding: 2rem;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .header h1 {
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            font-weight: 900;
+            color: #0284C7;
+            margin-bottom: 0.5rem;
+        }
+        .header p {
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            color: #64748B;
+        }
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .game-card {
+            background: white;
+            border-radius: 24px;
+            padding: 2rem;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 0 #E2E8F0, 0 15px 25px rgba(0,0,0,0.08);
+            border: 3px solid transparent;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .game-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 13px 0 #E2E8F0, 0 20px 35px rgba(0,0,0,0.12);
+            border-color: #0284C7;
+        }
+        .game-card:active {
+            transform: translateY(3px);
+            box-shadow: 0 3px 0 #E2E8F0, 0 5px 10px rgba(0,0,0,0.08);
+        }
+        .game-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            filter: drop-shadow(0 5px 10px rgba(0,0,0,0.2));
+        }
+        .game-title {
+            font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+            font-weight: 800;
+            color: #1E293B;
+            margin-bottom: 0.5rem;
+        }
+        .game-desc {
+            font-size: clamp(0.9rem, 2vw, 1rem);
+            color: #64748B;
+            margin-bottom: 1rem;
+        }
+        .game-badge {
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            background: linear-gradient(135deg, #0284C7, #38BDF8);
+            color: white;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+        .back-btn {
+            display: inline-block;
+            margin-bottom: 2rem;
+            padding: 0.8rem 1.5rem;
+            background: white;
+            color: #0284C7;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            box-shadow: 0 4px 0 #E2E8F0, 0 8px 15px rgba(0,0,0,0.1);
+            transition: all 0.2s ease;
+        }
+        .back-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 0 #E2E8F0, 0 12px 20px rgba(0,0,0,0.15);
+        }
+        .back-btn:active {
+            transform: translateY(2px);
+            box-shadow: 0 2px 0 #E2E8F0, 0 4px 8px rgba(0,0,0,0.08);
+        }
+        .zalo-widget {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: #0068FF;
+            color: white;
+            padding: 1rem;
+            border-radius: 50%;
+            font-size: 2rem;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,104,255,0.4);
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        .zalo-widget:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <a href=".." class="back-btn">← Quay lại</a>
+    
+    <div class="header">
+        <h1>🎮 THƯ VIỆN TRÒ CHƠI LỊCH SỬ</h1>
+        <p>Chọn trò chơi để bắt đầu khám phá</p>
+    </div>
+
+    <div class="games-grid">
+        <a href="51_thcs_lich_su_khang_chien/index.html" class="game-card">
+            <div class="game-icon">🏛️</div>
+            <h2 class="game-title">Giải Cứu Nhà Sử Học</h2>
+            <p class="game-desc">Kháng chiến chống xâm lược - Lịch sử THCS</p>
+            <span class="game-badge">Lớp 8-9</span>
+        </a>
+
+        <!-- Placeholder for future games -->
+        <div class="game-card" style="opacity: 0.6; cursor: not-allowed;">
+            <div class="game-icon">🔒</div>
+            <h2 class="game-title">Trò Chơi Sắp Ra Mắt</h2>
+            <p class="game-desc">Nội dung đang được xây dựng</p>
+            <span class="game-badge" style="background: #94A3B8;">Coming Soon</span>
+        </div>
+    </div>
+
+    <a href="https://zalo.me" class="zalo-widget" target="_blank" title="Hỗ trợ giáo viên qua Zalo">
+        💬
+    </a>
+
+    <script>
+        // Track game selection
+        function selectGame(gameName) {
+            localStorage.setItem('selectedGame', gameName);
+        }
+    </script>
+</body>
+</html>
